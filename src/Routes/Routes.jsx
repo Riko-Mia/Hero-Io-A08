@@ -4,6 +4,9 @@ import App from "../App";
 import Root from "../Pages/Root/Root";
 import ErrorPage from "../ErrorPages/ErrorPages";
 import Home from "../Components/Home/Home";
+import Apps from "../Components/Apps/Apps";
+import AppDetails from "../Components/Apps/AppDetails";
+// import ShowAllApps from "../Components/Card/ShowAllApps";
 // import Banner from "../Components/BannerSection/BannerSection";
 
 
@@ -19,6 +22,21 @@ export const router = createBrowserRouter([
                 loader:() => fetch("data.json"),
                 path: "/",
                 Component: Home
+            },
+            {
+                path:"/apps",
+                loader:() => fetch("data.json"),
+                Component: Apps
+            },
+            // {
+            //     path:"/showAllApps",
+            //     loader:() => fetch("data.json"),
+            //     Component: ShowAllApps
+            // },
+            {
+                loader:() => fetch("/data.json"),
+                path:'/apps/appDetails/:id',
+                Component: AppDetails
             }
         ]
     }

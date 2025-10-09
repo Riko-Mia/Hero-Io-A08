@@ -1,13 +1,13 @@
 
 // import logo from '../assets/logo.png'
-import { NavLink } from 'react-router'
+import { Link, NavLink } from 'react-router'
 import logo from '../../assets/logo.png'
 
 const NavBar = () =>{
 
   const navLink = (
 
-       <div className='text-[20px] space-x-8'>
+       <div className='text-[20px] space-x-8  lg:flex '>
        {/* <li><a href='/'>Home</a></li>
         <li><a href='apps'>Apps</a></li>
         <li><a href='installation'>Installation</a></li>
@@ -27,7 +27,8 @@ const NavBar = () =>{
   <div className="navbar-start">
     <div className="dropdown">
       <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-        <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 
+        0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
       </div>
       <ul
         tabIndex={0}
@@ -41,7 +42,7 @@ const NavBar = () =>{
       {navLink}
       </ul>
     </div>
-    <a className="btn btn-ghost text-xl"><img src={logo} width='40px'></img> <h3 className='text-[#9F62F2]'>HERO.IO</h3></a>
+    <Link to="/" className="btn btn-ghost text-xl"><img src={logo} width='40px'></img> <h3 className='text-[#9F62F2]'>HERO.IO</h3></Link>
   </div>
 
   <div className="navbar-center hidden lg:flex">

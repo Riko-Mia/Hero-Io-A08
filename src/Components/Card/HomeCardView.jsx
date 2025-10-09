@@ -1,12 +1,13 @@
 /* eslint-disable no-irregular-whitespace */
 import React from "react";
 import Card from "./Card";
+import { Link } from "react-router";
 
 
 
 const HomeCardView = ({data}) =>{
     const dataSlice = data.slice(0,8)
-    console.log(dataSlice)
+    // console.log(dataSlice)
 
     return(
         <>
@@ -17,7 +18,7 @@ const HomeCardView = ({data}) =>{
                     
                 }
             </div>
-            <div className='navbar-end m-[60px]'><a className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] px-6 text-white">Show All</a></div>
+            <div className='navbar-end m-[60px]'><Link to="/apps"  className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] px-20 text-white">Show All</Link></div>
         </>
     )
 }
