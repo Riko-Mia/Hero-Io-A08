@@ -7,24 +7,24 @@ import downloadIcon from '../../assets/icon-downloads.png'
 
 
 const Card = ({singleApp}) =>{
- const {downloads, image, ratingAvg, title} = singleApp 
+ const {downloads, image, ratingAvg, title, companyName} = singleApp 
 
     return(
         <div className=" text-center ">
 
-            <div className="card bg-base-100 w-96 shadow-sm">
-  <figure>
+            <div className="card bg-base-100 min-h-[435px] rounded-2xl shadow-sm">
+  <figure className=" min-h-[220px] bg-[#D9D9D9] rounded-2xl ">
     <img
       src={image}
       alt="Shoes" />
   </figure>
-  <div className="card-body">
+  <div className="card-body text-left">
     <h2 className="card-title">
       {title}
       {/* <div className="badge badge-secondary">NEW</div> */}
     </h2>
-    <p>A card component has a figure, a body part, and inside body there are title and actions parts</p>
-    <div className="card-actions justify-around">
+    <p>{companyName}</p>
+    <div className="card-actions justify-between">
       <div className="badge bg-[#F1F5E8] text-[#00D390] text-[16px]"><img className="w-[16px]" src={downloadIcon}></img> {downloads}</div>
       <div className="badge bg-[#FFF0E1 text-[#FF8811] text-[16px]"><img className="w-[16px]" src={ratingsIcon}></img>{ratingAvg}</div>
     </div>

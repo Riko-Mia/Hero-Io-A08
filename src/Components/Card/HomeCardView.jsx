@@ -5,14 +5,20 @@ import Card from "./Card";
 
 
 const HomeCardView = ({data}) =>{
-console.log(data)
+    const dataSlice = data.slice(0,8)
+    console.log(dataSlice)
+
     return(
-        <div className=" text-center ">
+        <>
+            <div className=" mx-[80px] text-center grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             
-            {
-                data.map((singleApp)=><Card singleApp={singleApp} key={singleApp.id}></Card>)
-            }
-        </div>
+                {
+                    dataSlice.map((singleApp)=><Card singleApp={singleApp} key={singleApp.id}></Card>)
+                    
+                }
+            </div>
+            <div className='navbar-end m-[60px]'><a className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] px-6 text-white">Show All</a></div>
+        </>
     )
 }
 

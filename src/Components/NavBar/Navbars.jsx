@@ -1,16 +1,23 @@
 
 // import logo from '../assets/logo.png'
+import { NavLink } from 'react-router'
 import logo from '../../assets/logo.png'
 
 const NavBar = () =>{
 
   const navLink = (
 
-       <>
-       <li><a href='/'>Home</a></li>
+       <div className='text-[20px] space-x-8'>
+       {/* <li><a href='/'>Home</a></li>
         <li><a href='apps'>Apps</a></li>
         <li><a href='installation'>Installation</a></li>
-       </>
+        <NavLink to="/about">About</NavLink> */}
+        <li><NavLink to="/">Home</NavLink></li>
+        <li><NavLink to="/apps">Apps</NavLink></li>
+        <li><NavLink to="/installation">Installation</NavLink></li>
+
+        
+       </div>
   )
 
 
@@ -24,7 +31,7 @@ const NavBar = () =>{
       </div>
       <ul
         tabIndex={0}
-        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        className="menu menu-sm dropdown-content flex bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
         {/* <li><a>Item 1</a></li>
         <li><a>Item 2</a></li>
         <li><a>Item 3</a></li>

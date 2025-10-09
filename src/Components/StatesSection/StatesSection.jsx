@@ -4,7 +4,7 @@ import React from "react";
 const StatesSection = () =>{
 
     return(
-        <div className="w-full mt-[-20px] pt-[60px] bg-linear-to-r from-[#632EE3] to-[#9F62F2] min-h-[410px] m-auto text-center">
+        <div className="w-full pt-[60px] bg-linear-to-r from-[#632EE3] to-[#9F62F2] min-h-[410px] m-auto text-center">
             <h1 className="text-[48px] p-[20px] font-bold text-white ">Trusted by Millions, Built for You</h1>
             {/* <div className=" justify-center text-center mt-6"> */}
                 <div className=" max-w-[1440px] m-auto flex justify-around  text-white gap-8">

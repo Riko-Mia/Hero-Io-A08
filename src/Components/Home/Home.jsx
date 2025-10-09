@@ -10,7 +10,7 @@ const Home = () =>{
     // console.log(data)
 
     return(
-        <div>
+        <div className="bg-[#D2D2D2]">
             {/* <h1>home page</h1> */}
             <Banner></Banner>
             <StatesSection></StatesSection>
