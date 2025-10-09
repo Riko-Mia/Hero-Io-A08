@@ -3,7 +3,8 @@ import { createBrowserRouter } from "react-router";
 import App from "../App";
 import Root from "../Pages/Root/Root";
 import ErrorPage from "../ErrorPages/ErrorPages";
-import Home from "../Home/Home";
+import Home from "../Components/Home/Home";
+// import Banner from "../Components/BannerSection/BannerSection";
 
 
 
@@ -15,6 +16,7 @@ export const router = createBrowserRouter([
         children:[
             {
                 index: true,
+                loader:() => fetch("data.json"),
                 path: "/",
                 Component: Home
             }
