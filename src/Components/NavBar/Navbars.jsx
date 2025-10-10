@@ -53,7 +53,7 @@ const NavBar = () =>{
     {navLink}
     </ul>
   </div>
-    <div className='navbar-end'><a className="btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] px-6 text-white"><i class="fa-brands fa-github"></i> Contribute</a></div>
+    <div className='navbar-end'><a href='https://github.com/Riko-Mia' target='_blank' className=" btn bg-linear-to-r from-[#632EE3] to-[#9F62F2] px-6 text-white"><i class="fa-brands fa-github"></i> Contribute</a></div>
 </div>
         </>
     )
