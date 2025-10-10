@@ -1,434 +1,629 @@
 [
   {
-    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-    "title": "TaskFlow",
-    "companyName": "ZenSoft",
+    "image": "https://placehold.co/400x400/3b5998/ffffff?text=FBOOK",
+    "title": "Global Social Connection Platform",
+    "companyName": "CommuniLink Corp.",
     "id": 1,
-    "description": "TaskFlow helps teams organize, plan, and track work seamlessly. With smart task boards, reminders, and analytics, it keeps projects on schedule. Ideal for remote and hybrid teams, it simplifies collaboration and improves productivity with an elegant, distraction-free design.",
-    "size": 54,
-    "reviews": 2100,
+    "description": "Social Circle redefines digital connection, offering a seamless platform to share your life and stay updated with friends and family worldwide. Post photos and videos, share status updates, and engage in real-time conversations. Our advanced news feed algorithm ensures you see the content that matters most to you, filtering out noise and promoting genuine interaction. Create private groups for specific hobbies or events, host live video streams, and utilize our marketplace to buy and sell items locally. We are committed to a safe, positive environment, employing robust moderation tools to protect our users. Join the millions already enjoying a richer, more authentic social experience. **Start connecting with your circle today!**",
+    "descriptionTwo": "The platform features end-to-end encrypted direct messaging for private chats and secure video calling. Users can customize their profile privacy settings to control who sees their content. We offer a built-in calendar for planning events and sending out invites directly. The app is optimized for both low-bandwidth areas and high-resolution media sharing, ensuring a smooth experience for all users, no matter their connectivity. **New features include AI-powered photo tagging and memory generation.**",
+    "size": 210,
+    "reviews": "12.5M",
     "ratingAvg": 4.5,
-    "downloads": 120000,
+    "downloads": "250M",
     "ratings": [
-      { "name": "1 star", "count": 100 },
-      { "name": "2 star", "count": 150 },
-      { "name": "3 star", "count": 200 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 1150 }
+      { "name": "1 star", "count": 1000000 },
+      { "name": "2 star", "count": 1500000 },
+      { "name": "3 star", "count": 2500000 },
+      { "name": "4 star", "count": 3500000 },
+      { "name": "5 star", "count": 4000000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1551817958-20204d6ab1f8",
-    "title": "FitPulse",
-    "companyName": "Healthify",
+    "image": "https://placehold.co/400x400/833ab4/ffffff?text=INSTA",
+    "title": "Chroma Photo and Video Editor",
+    "companyName": "Visual Sparks Studio",
     "id": 2,
-    "description": "FitPulse tracks workouts, sleep, and nutrition to help users achieve fitness goals faster. It includes custom workout plans, real-time activity monitoring, and progress charts. Stay healthy and motivated with AI-based performance insights tailored to your lifestyle.",
-    "size": 80,
-    "reviews": 3500,
+    "description": "Unleash your creative potential with Chroma, the ultimate photo and video editing suite for mobile. Apply stunning, professional-grade filters, adjust exposure with fine-tuned controls, and utilize our intelligent AI object removal tool. The video editor supports multi-layer editing, trimming, splicing, and adding royalty-free music tracks from our extensive library. Create captivating stories and reels for all social platforms with specialized templates and aspect ratios. Whether you're a casual user or a professional content creator, Chroma provides all the tools you need to make your visuals stand out. **Download now and elevate your social media game!**",
+    "descriptionTwo": "Chroma includes a massive, constantly updated library of trending effects, including complex geometric overlays and subtle light leaks. The app supports non-destructive editing, allowing you to revert or adjust any step of your process. Premium access unlocks 4K video export and a full suite of HSL color correction tools. The user interface is intuitively designed for speed, helping you edit and share your content faster than ever. **Our advanced stabilization feature smooths out shaky footage effortlessly.**",
+    "size": 350,
+    "reviews": "8.1M",
     "ratingAvg": 4.7,
-    "downloads": 240000,
+    "downloads": "180M",
     "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 2080 }
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2200000 },
+      { "name": "5 star", "count": 5000000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
-    "title": "CodeMate",
-    "companyName": "DevTools Inc",
+    "image": "https://placehold.co/400x400/25d366/ffffff?text=WAAPP",
+    "title": "Secure Talk Encrypted Voice Messenger",
+    "companyName": "Global Connect Solutions",
     "id": 3,
-    "description": "CodeMate is an intelligent code editor built for modern developers. It supports multiple languages, real-time collaboration, and automatic syntax corrections. With its sleek UI and fast performance, it’s designed to simplify development and enhance coding efficiency.",
-    "size": 120,
-    "reviews": 1800,
-    "ratingAvg": 4.3,
-    "downloads": 87000,
-    "ratings": [
-      { "name": "1 star", "count": 90 },
-      { "name": "2 star", "count": 150 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 500 },
-      { "name": "5 star", "count": 760 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1522199710521-72d69614c702",
-    "title": "NoteEase",
-    "companyName": "CreativeSoft",
-    "id": 4,
-    "description": "NoteEase is a digital notepad designed to simplify your ideas. Sync across devices, categorize with tags, and never lose important notes. With offline mode and real-time cloud backup, it ensures your creativity flows anytime and anywhere.",
-    "size": 40,
-    "reviews": 4200,
-    "ratingAvg": 4.8,
-    "downloads": 310000,
-    "ratings": [
-      { "name": "1 star", "count": 80 },
-      { "name": "2 star", "count": 120 },
-      { "name": "3 star", "count": 260 },
-      { "name": "4 star", "count": 840 },
-      { "name": "5 star", "count": 2900 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1525186402429-b4ff38bedbec",
-    "title": "PhotoForge",
-    "companyName": "PixelCraft",
-    "id": 5,
-    "description": "PhotoForge brings powerful photo editing tools to your fingertips. Apply filters, enhance details, and create stunning visuals instantly. From quick fixes to professional retouching, PhotoForge combines speed and creativity in one easy-to-use app.",
-    "size": 96,
-    "reviews": 3800,
-    "ratingAvg": 4.6,
-    "downloads": 450000,
-    "ratings": [
-      { "name": "1 star", "count": 160 },
-      { "name": "2 star", "count": 210 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 2330 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2",
-    "title": "ChatHive",
-    "companyName": "BeeChat Labs",
-    "id": 6,
-    "description": "ChatHive is a next-generation messaging app with end-to-end encryption. Chat securely, share photos, and create communities. With AI-powered spam protection and file sharing, it redefines the way you communicate online and offline.",
-    "size": 65,
-    "reviews": 2700,
-    "ratingAvg": 4.4,
-    "downloads": 175000,
-    "ratings": [
-      { "name": "1 star", "count": 130 },
-      { "name": "2 star", "count": 180 },
-      { "name": "3 star", "count": 290 },
-      { "name": "4 star", "count": 720 },
-      { "name": "5 star", "count": 1380 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1557804506-669a67965ba0",
-    "title": "FinancePro",
-    "companyName": "WealthWorks",
-    "id": 7,
-    "description": "FinancePro makes managing money simple and effective. Track spending, create budgets, and analyze your investments with ease. Its AI insights help you understand financial patterns and make better long-term savings and investment decisions.",
-    "size": 89,
-    "reviews": 4900,
-    "ratingAvg": 4.9,
-    "downloads": 530000,
-    "ratings": [
-      { "name": "1 star", "count": 90 },
-      { "name": "2 star", "count": 120 },
-      { "name": "3 star", "count": 310 },
-      { "name": "4 star", "count": 890 },
-      { "name": "5 star", "count": 3490 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1555617117-08bda0fa8e25",
-    "title": "LearnPro",
-    "companyName": "EduSmart",
-    "id": 8,
-    "description": "LearnPro is an online learning platform that connects students with expert instructors. Take interactive video lessons, track your learning progress, and gain certifications. Ideal for professionals upgrading skills or beginners exploring new fields.",
-    "size": 150,
-    "reviews": 6100,
-    "ratingAvg": 4.8,
-    "downloads": 690000,
-    "ratings": [
-      { "name": "1 star", "count": 140 },
-      { "name": "2 star", "count": 210 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 1100 },
-      { "name": "5 star", "count": 4250 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0",
-    "title": "Travelio",
-    "companyName": "WanderTech",
-    "id": 9,
-    "description": "Travelio helps you discover destinations, compare hotel deals, and book trips easily. With smart recommendations and offline itinerary access, it’s the perfect travel companion for both business and leisure explorers.",
-    "size": 95,
-    "reviews": 2200,
-    "ratingAvg": 4.3,
-    "downloads": 130000,
-    "ratings": [
-      { "name": "1 star", "count": 100 },
-      { "name": "2 star", "count": 160 },
-      { "name": "3 star", "count": 270 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 1070 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1517430816045-df4b7de11d1d",
-    "title": "Weatherly",
-    "companyName": "SkySoft",
-    "id": 10,
-    "description": "Weatherly delivers hyper-accurate forecasts with real-time alerts, radar maps, and hourly temperature predictions. Stay safe and plan ahead with personalized weather notifications and beautiful, interactive visualizations.",
-    "size": 60,
-    "reviews": 3100,
-    "ratingAvg": 4.5,
-    "downloads": 210000,
-    "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 180 },
-      { "name": "3 star", "count": 320 },
-      { "name": "4 star", "count": 800 },
-      { "name": "5 star", "count": 1680 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1535223289827-42f1e9919769",
-    "title": "Readify",
-    "companyName": "Bookverse",
-    "id": 11,
-    "description": "Readify lets you explore thousands of eBooks across genres, highlight text, and sync reading progress. Its offline mode and personalized recommendations make reading convenient and enjoyable anytime, anywhere.",
-    "size": 130,
-    "reviews": 5200,
-    "ratingAvg": 4.7,
-    "downloads": 490000,
-    "ratings": [
-      { "name": "1 star", "count": 150 },
-      { "name": "2 star", "count": 220 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 1000 },
-      { "name": "5 star", "count": 3430 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
-    "title": "MusicVibe",
-    "companyName": "TuneStream",
-    "id": 12,
-    "description": "MusicVibe gives you access to millions of songs, podcasts, and playlists. Discover trending tracks, stream offline, and enjoy a seamless audio experience across all devices with adaptive sound quality.",
+    "description": "Secure Talk is the definitive app for private, high-quality communication, utilizing industry-leading end-to-end encryption for all messages, voice calls, and video calls. Send media, documents, and location data without fear of interception. Our platform is fast, reliable, and incredibly simple to use, offering group chat functionality and customizable notifications. We are committed to never storing your conversation data or selling user metadata to third parties. Secure Talk also features a multi-platform design, allowing you to seamlessly continue conversations across your phone, tablet, and desktop computer. **Communicate freely knowing your privacy is guaranteed.**",
+    "descriptionTwo": "Key features include disappearing messages for extra privacy, large file transfer capability up to 2GB, and high-definition video conferencing for up to 10 participants. The app requires minimal permissions to function and operates efficiently on low-power mode. You can secure your chats with biometric authentication like fingerprint or face recognition. **We provide an optional 'Burner Mode' which instantly deletes all conversation history from both devices upon command.**",
     "size": 180,
-    "reviews": 6400,
-    "ratingAvg": 4.9,
-    "downloads": 980000,
-    "ratings": [
-      { "name": "1 star", "count": 100 },
-      { "name": "2 star", "count": 150 },
-      { "name": "3 star", "count": 420 },
-      { "name": "4 star", "count": 1100 },
-      { "name": "5 star", "count": 4630 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
-    "title": "MindEase",
-    "companyName": "CalmTech",
-    "id": 13,
-    "description": "MindEase is a guided meditation and relaxation app built to reduce stress. Explore breathing exercises, sleep sounds, and daily mindfulness routines to enhance focus and emotional well-being.",
-    "size": 85,
-    "reviews": 5000,
-    "ratingAvg": 4.8,
-    "downloads": 570000,
-    "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 190 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 3490 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51",
-    "title": "ShopQuick",
-    "companyName": "Retailify",
-    "id": 14,
-    "description": "ShopQuick is a fast and reliable shopping app featuring thousands of products, deals, and discounts. Track orders, compare prices, and enjoy smooth checkout with secure payment gateways and personalized recommendations.",
-    "size": 102,
-    "reviews": 7200,
+    "reviews": "20.3M",
     "ratingAvg": 4.6,
-    "downloads": 880000,
+    "downloads": "500M",
     "ratings": [
-      { "name": "1 star", "count": 300 },
-      { "name": "2 star", "count": 400 },
-      { "name": "3 star", "count": 700 },
-      { "name": "4 star", "count": 1300 },
-      { "name": "5 star", "count": 4500 }
+      { "name": "1 star", "count": 1500000 },
+      { "name": "2 star", "count": 2000000 },
+      { "name": "3 star", "count": 3500000 },
+      { "name": "4 star", "count": 5000000 },
+      { "name": "5 star", "count": 8300000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1581091012184-5c8b9a7f3a26",
-    "title": "DocuScan",
-    "companyName": "OfficeWave",
-    "id": 15,
-    "description": "DocuScan turns your smartphone into a portable scanner. Capture high-quality documents, crop automatically, and convert to PDF instantly. Sync files securely across cloud storage for easy sharing and management.",
-    "size": 75,
-    "reviews": 2400,
+    "image": "https://placehold.co/400x400/1da1f2/ffffff?text=XLOG",
+    "title": "Echo Stream Real-time News",
+    "companyName": "InfoSphere Media",
+    "id": 4,
+    "description": "Stay instantly updated with Echo Stream, the platform designed for fast, real-time information dissemination and public dialogue. Follow breaking news, trending topics, and influential voices across politics, tech, and entertainment. Post short, impactful updates, share media, and participate in lively community discussions through threads and direct replies. Our advanced trending algorithm highlights the most important conversations as they happen, giving you a pulse on the global conversation. The customizable feed ensures you filter out noise and focus on what truly matters. **Your connection to the world, instant and unfiltered.**",
+    "descriptionTwo": "Echo Stream offers a robust 'Mute' and 'Block' feature set for managing your experience and includes a dedicated 'Spaces' feature for live audio conversations. Premium users benefit from extended character limits and priority visibility. The app is highly optimized for scrolling and fast loading, even with extensive media content. **We are continually working to improve our content verification and labeling system.**",
+    "size": 150,
+    "reviews": "5.9M",
+    "ratingAvg": 4.1,
+    "downloads": "90M",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 1200000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 1400000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/ff0000/ffffff?text=YTUBE",
+    "title": "Vision Play Video Streaming",
+    "companyName": "Stream Dynamics Co.",
+    "id": 5,
+    "description": "Dive into a vast ocean of content with Vision Play, your gateway to trending videos, original series, and live streams from millions of creators. Discover new music, learn a skill, or catch up on the latest gaming streams—it's all here. Our smart recommendation engine tailors content suggestions based on your viewing history, ensuring you never run out of things to watch. Subscribe to your favorite channels and receive instant notifications when they post new content. Vision Play supports high-definition streaming and includes controls for managing playback speed and video quality. **Get ready to binge-watch your favorite topics!**",
+    "descriptionTwo": "Key features include picture-in-picture mode for multitasking and the ability to download videos for offline viewing (premium only). We provide comprehensive parental controls for safe family viewing. The app offers multi-language caption support and translation services for global content access. **Vision Play is optimized for smart TV casting and seamless integration with external media players.**",
+    "size": 280,
+    "reviews": "30.1M",
     "ratingAvg": 4.4,
-    "downloads": 160000,
+    "downloads": "1B+",
     "ratings": [
-      { "name": "1 star", "count": 110 },
-      { "name": "2 star", "count": 160 },
-      { "name": "3 star", "count": 250 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 1280 }
+      { "name": "1 star", "count": 2500000 },
+      { "name": "2 star", "count": 3500000 },
+      { "name": "3 star", "count": 5000000 },
+      { "name": "4 star", "count": 8100000 },
+      { "name": "5 star", "count": 11000000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216",
-    "title": "FoodDash",
-    "companyName": "QuickEats",
-    "id": 16,
-    "description": "FoodDash connects you with local restaurants and fast delivery services. Browse menus, order in seconds, and track deliveries in real-time. With offers and smart recommendations, dining at home has never been easier.",
-    "size": 110,
-    "reviews": 5600,
-    "ratingAvg": 4.7,
-    "downloads": 720000,
-    "ratings": [
-      { "name": "1 star", "count": 200 },
-      { "name": "2 star", "count": 260 },
-      { "name": "3 star", "count": 400 },
-      { "name": "4 star", "count": 1100 },
-      { "name": "5 star", "count": 3640 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1557682250-33bd709cbe85",
-    "title": "Artify",
-    "companyName": "DesignCore",
-    "id": 17,
-    "description": "Artify is a design suite for artists and creators. Create illustrations, social posts, and mockups using AI tools. Its templates and export options make professional design accessible for everyone.",
-    "size": 200,
-    "reviews": 4300,
-    "ratingAvg": 4.5,
-    "downloads": 460000,
-    "ratings": [
-      { "name": "1 star", "count": 180 },
-      { "name": "2 star", "count": 210 },
-      { "name": "3 star", "count": 380 },
-      { "name": "4 star", "count": 900 },
-      { "name": "5 star", "count": 2630 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1531497865144-0464ef8fb9c3",
-    "title": "HomeGuard",
-    "companyName": "SafeTech",
-    "id": 18,
-    "description": "HomeGuard keeps your home safe with live camera feeds, motion alerts, and AI intrusion detection. Control security devices remotely and receive instant notifications wherever you are.",
-    "size": 88,
-    "reviews": 2800,
-    "ratingAvg": 4.4,
-    "downloads": 190000,
-    "ratings": [
-      { "name": "1 star", "count": 130 },
-      { "name": "2 star", "count": 190 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 700 },
-      { "name": "5 star", "count": 1480 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1545239351-1141bd82e8a6",
-    "title": "DriveSync",
-    "companyName": "AutoLink",
-    "id": 19,
-    "description": "DriveSync connects your car and phone, offering trip tracking, fuel analysis, and driving behavior reports. Stay safe with maintenance reminders and real-time route optimization for long drives.",
-    "size": 120,
-    "reviews": 1900,
-    "ratingAvg": 4.2,
-    "downloads": 100000,
-    "ratings": [
-      { "name": "1 star", "count": 120 },
-      { "name": "2 star", "count": 180 },
-      { "name": "3 star", "count": 320 },
-      { "name": "4 star", "count": 540 },
-      { "name": "5 star", "count": 740 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
-    "title": "SoundBoost",
-    "companyName": "AudioPro",
-    "id": 20,
-    "description": "SoundBoost enhances your listening experience with customizable equalizers, 3D surround sound, and noise reduction. Perfect for audiophiles seeking clarity and powerful bass in any environment.",
-    "size": 95,
-    "reviews": 2500,
-    "ratingAvg": 4.5,
-    "downloads": 250000,
-    "ratings": [
-      { "name": "1 star", "count": 150 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 680 },
-      { "name": "5 star", "count": 1170 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1533750349088-cd871a92f312",
-    "title": "StudyPal",
-    "companyName": "Brainify",
-    "id": 21,
-    "description": "StudyPal helps students plan study schedules, take digital notes, and track learning goals. With flashcards, reminders, and focus timers, it turns studying into a structured and enjoyable process.",
-    "size": 77,
-    "reviews": 3600,
-    "ratingAvg": 4.6,
-    "downloads": 410000,
-    "ratings": [
-      { "name": "1 star", "count": 140 },
-      { "name": "2 star", "count": 200 },
-      { "name": "3 star", "count": 330 },
-      { "name": "4 star", "count": 820 },
-      { "name": "5 star", "count": 2110 }
-    ]
-  },
-  {
-    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
-    "title": "TimeTrack",
-    "companyName": "ProdigySoft",
-    "id": 22,
-    "description": "TimeTrack is a smart time management app for freelancers and professionals. Track work hours, set project goals, and generate insightful productivity reports with ease.",
-    "size": 55,
-    "reviews": 2100,
+    "image": "https://placehold.co/400x400/0077b5/ffffff?text=LINKED",
+    "title": "Career Nexus Job Platform",
+    "companyName": "Talent Bridge Networks",
+    "id": 6,
+    "description": "Career Nexus is the premier digital destination for professional networking, job searching, and career development. Build your professional profile, connect with colleagues, and engage with industry leaders through insightful posts and articles. Our powerful job search engine filters millions of openings based on your skills, experience, and preferred location. Access personalized learning courses and certifications to continuously upgrade your expertise and stay competitive in the job market. Use the in-app messaging feature to connect directly with recruiters and hiring managers. **Advance your career and build your professional brand today.**",
+    "descriptionTwo": "Features include 'Salary Insights' tools, interview preparation guides, and a dedicated section for posting and discovering freelance projects. The app provides weekly reports summarizing relevant industry news and new professional connections. **Premium subscriptions unlock direct messaging to non-connections and a full view of who has visited your profile.**",
+    "size": 190,
+    "reviews": "4.8M",
     "ratingAvg": 4.3,
-    "downloads": 160000,
+    "downloads": "75M",
     "ratings": [
-      { "name": "1 star", "count": 100 },
-      { "name": "2 star", "count": 180 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 600 },
-      { "name": "5 star", "count": 920 }
+      { "name": "1 star", "count": 400000 },
+      { "name": "2 star", "count": 600000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 1500000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1525186402429-b4ff38bedbec",
-    "title": "GameHub",
-    "companyName": "NextPlay",
-    "id": 23,
-    "description": "GameHub is a one-stop platform for gamers. Browse, download, and manage indie and AAA titles. Get reviews, live updates, and connect with gaming communities worldwide.",
-    "size": 250,
-    "reviews": 5100,
+    "image": "https://placehold.co/400x400/000000/ffffff?text=SPOTIFY",
+    "title": "Sound Stream Music and Podcasts",
+    "companyName": "Audio Flow Labs",
+    "id": 7,
+    "description": "Immerse yourself in Sound Stream's massive library of millions of songs, albums, and exclusive podcasts from artists around the globe. Discover new favorites with personalized playlists generated by our cutting-edge AI based on your listening habits. Create your own custom playlists, download tracks for offline enjoyment, and share your discoveries instantly with friends. The app provides high-quality audio streaming, customizable equalization settings, and seamless integration with smart speakers and car systems. Whether you need a workout mix or a relaxed evening soundtrack, Sound Stream has the perfect audio experience for every moment. **Turn up the volume and start listening now!**",
+    "descriptionTwo": "The app includes a dedicated Car Mode with simplified controls for safer driving. Free users can enjoy shuffled playback with occasional ads, while premium unlocks on-demand play, unlimited skips, and ad-free listening. **Our 'Lyrics Sync' feature displays real-time lyrics that scroll with the music.**",
+    "size": 110,
+    "reviews": "15.9M",
+    "ratingAvg": 4.6,
+    "downloads": "300M",
+    "ratings": [
+      { "name": "1 star", "count": 1100000 },
+      { "name": "2 star", "count": 1500000 },
+      { "name": "3 star", "count": 2800000 },
+      { "name": "4 star", "count": 4500000 },
+      { "name": "5 star", "count": 6000000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/4285f4/ffffff?text=GMAIL",
+    "title": "Mail Hub Smart Inbox",
+    "companyName": "Digital Data Systems",
+    "id": 8,
+    "description": "Mail Hub revolutionizes email management with its intelligent inbox that automatically categorizes and filters incoming messages. Our powerful spam detection keeps your inbox clean, while smart reply suggestions help you compose responses faster than ever. Manage multiple accounts (personal and business) from a single, unified interface. The integrated calendar and task reminders ensure you stay on top of your schedule directly from your email. Mail Hub provides robust security features, including two-factor authentication and warning alerts for suspicious emails. **Experience smarter, safer, and more organized communication today.**",
+    "descriptionTwo": "Features include 'Snooze' functionality to temporarily hide emails and bring them back when you are ready to deal with them. The app is fully integrated with cloud storage services for easy file attachment. **We offer a 'Confidential Mode' for sending emails that prevent recipients from forwarding, copying, or printing their content.**",
+    "size": 95,
+    "reviews": "1.1M",
+    "ratingAvg": 4.8,
+    "downloads": "25M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 720000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/607d8b/ffffff?text=CLOUD",
+    "title": "Data Vault Secure Cloud Storage",
+    "companyName": "SecureSync Technologies",
+    "id": 9,
+    "description": "Data Vault offers a secure, scalable solution for backing up, storing, and accessing all your digital files in the cloud. Automatically sync photos, videos, and documents across all your devices, ensuring your important data is always safe and up-to-date. Share files and folders with colleagues or family using customizable access permissions and password protection. Our service utilizes zero-knowledge encryption, meaning only you can view your files. Data Vault is the reliable way to free up device space while maintaining instant access to your entire digital library. **Never worry about losing a file again!**",
+    "descriptionTwo": "Features include version history to restore older versions of files and automatic camera roll backup. The app supports secure file sharing via time-limited links. **We offer a dedicated 'Offline Mode' to mark and access essential files without an internet connection.**",
+    "size": 60,
+    "reviews": "400K",
+    "ratingAvg": 4.5,
+    "downloads": "8M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 15000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 250000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/9b59b6/ffffff?text=PUZZLE",
+    "title": "Mind Warp Brain Training",
+    "companyName": "Cognito Games Studio",
+    "id": 10,
+    "description": "Boost your cognitive abilities with Mind Warp, the scientifically backed brain training app featuring a diverse collection of engaging games and logic puzzles. Train your memory, attention, problem-solving skills, and verbal fluency with daily personalized workout sessions. Our progress tracker uses detailed charts to show your improvement over time across different cognitive areas. Engage in fun, competitive challenges against friends or other global users to keep your mind sharp and motivated. Developed in collaboration with neuroscientists, Mind Warp makes mental fitness an enjoyable daily routine. **Challenge your brain and unlock your full potential!**",
+    "descriptionTwo": "The app includes over 30 unique training games, with new content released weekly. Set personalized goals for specific brain functions, such as 'processing speed' or 'working memory.' **Premium access provides unlimited play and in-depth performance analysis with comparative scoring against similar age groups.**",
+    "size": 130,
+    "reviews": "2.8M",
     "ratingAvg": 4.7,
-    "downloads": 890000,
+    "downloads": "45M",
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 1720000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/34495e/ffffff?text=MAPS",
+    "title": "Travel Scout Global Navigation",
+    "companyName": "RouteFinder Tech",
+    "id": 11,
+    "description": "Travel Scout is your essential companion for seamless global navigation, providing highly accurate, turn-by-turn directions for driving, walking, cycling, and public transit. Download entire regional maps for reliable offline use, saving data and ensuring navigation even in remote areas. Get real-time traffic updates, speed limit alerts, and point-of-interest suggestions (restaurants, gas stations, landmarks) along your route. The intuitive interface and clear voice guidance make complicated journeys easy. Plan multi-stop road trips, save your favorite routes, and explore the world with confidence. **Never get lost on your next adventure!**",
+    "descriptionTwo": "Features include an integrated augmented reality view that overlays directions onto your camera feed for pedestrian navigation. The app automatically recalculates routes to avoid unexpected closures or heavy congestion. **We offer a dedicated 'Local Discovery' section for finding unique, highly-rated spots near your current location.**",
+    "size": 250,
+    "reviews": "9.2M",
+    "ratingAvg": 4.4,
+    "downloads": "160M",
+    "ratings": [
+      { "name": "1 star", "count": 800000 },
+      { "name": "2 star", "count": 1000000 },
+      { "name": "3 star", "count": 1500000 },
+      { "name": "4 star", "count": 3000000 },
+      { "name": "5 star", "count": 2900000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/e67e22/ffffff?text=BOOK",
+    "title": "Novel Nook Ebook Reader",
+    "companyName": "Literary Digital Systems",
+    "id": 12,
+    "description": "Novel Nook provides instant access to millions of ebooks and audiobooks, from international bestsellers to indie gems across all genres. Customize your reading environment with adjustable fonts, background colors, and specialized night mode to minimize eye strain. Sync your reading position, notes, and highlights across all devices. The integrated recommendation engine suggests books based on your finished reads and wish list. Use the built-in dictionary and translation tools to enhance your comprehension. Whether you're commuting or relaxing at home, your next great read is just a tap away. **Carry a world of stories in your pocket!**",
+    "descriptionTwo": "The app supports popular formats like EPUB and PDF. Our unique 'Speed Reading Mode' guides your eyes across the text for quicker comprehension. **Subscription grants access to our premium library of exclusive audiobooks and literary masterclasses.**",
+    "size": 70,
+    "reviews": "1.4M",
+    "ratingAvg": 4.7,
+    "downloads": "22M",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 860000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/f39c12/ffffff?text=LIGHT",
+    "title": "Utility Torch Bright Flashlight",
+    "companyName": "Power Tools Corp.",
+    "id": 13,
+    "description": "Utility Torch is the most reliable, battery-efficient flashlight application available, turning your device's LED flash into a bright torch instantly. With a single-tap activation, it's ready exactly when you need it, whether you're finding keys in the dark or navigating a power outage. The simple, clean interface avoids unnecessary clutter and permissions. It includes a versatile strobe light feature with adjustable frequency for emergency signaling or fun. We focus on performance and minimal battery drain, making it the perfect everyday utility tool. **The brightest light in your pocket, guaranteed.**",
+    "descriptionTwo": "The app includes a widget for instant activation directly from your home screen without opening the app. We've ensured maximum compatibility across hundreds of different Android and iOS devices. **The premium version removes all ads and unlocks an SOS signaling mode.**",
+    "size": 15,
+    "reviews": "1.9M",
+    "ratingAvg": 4.9,
+    "downloads": "50M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 20000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 1665000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/2ecc71/ffffff?text=MONEY",
+    "title": "Budget Pal Finance Manager",
+    "companyName": "CashFlow Insights Ltd.",
+    "id": 14,
+    "description": "Take full command of your money with Budget Pal, the easy-to-use personal finance manager. Track all your income, expenses, and savings goals in one secure location. Automatically categorize transactions and visualize your spending habits with clear, customizable charts and reports. Set smart budgets for different categories, such as groceries or entertainment, and receive real-time alerts when you're approaching your limit. Our bank-level security ensures your financial data is always protected. Budget Pal helps you identify opportunities to save more and reach your financial milestones faster, simplifying the complex world of personal finance. **Your pathway to financial serenity starts today.**",
+    "descriptionTwo": "Features include a debt payoff calculator, recurring bill reminders, and support for multiple currencies. You can export detailed financial data in CSV format for tax preparation or deeper analysis. **The 'Net Worth' feature provides a holistic view of your assets and liabilities.**",
+    "size": 55,
+    "reviews": "700K",
+    "ratingAvg": 4.6,
+    "downloads": "11M",
+    "ratings": [
+      { "name": "1 star", "count": 8000 },
+      { "name": "2 star", "count": 12000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 455000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/7f8c8d/ffffff?text=FILM",
+    "title": "Movie Time HD Streaming",
+    "companyName": "Cinema View Platforms",
+    "id": 15,
+    "description": "Movie Time is your destination for high-definition streaming, offering a vast, curated library of classic movies, award-winning documentaries, and the latest new releases available to rent or purchase. Enjoy seamless playback with support for 4K quality and Dolby Atmos sound. Our smart recommendation engine suggests content based on your viewing history and personalized watchlists. Create multiple user profiles so every family member can have their own tailored experience. Download movies for offline viewing during travel. Movie Time brings the full cinematic experience directly to your mobile device or smart TV. **Popcorn not included, but highly recommended!**",
+    "descriptionTwo": "Features include detailed information pages for every title, showing cast, crew, ratings, and critic reviews. We offer customizable parental controls to restrict content based on rating. **Subscription unlocks our exclusive library of original series and classic film restorations.**",
+    "size": 180,
+    "reviews": "3.1M",
+    "ratingAvg": 4.5,
+    "downloads": "65M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1100000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/9c27b0/ffffff?text=CALC",
+    "title": "Pro Calc Scientific Unit Converter",
+    "companyName": "Math Wiz Labs",
+    "id": 16,
+    "description": "Pro Calc is the only calculator app you'll ever need, combining a powerful scientific calculator with an extensive unit converter and graphing capabilities. Perform complex trigonometric functions, logarithmic calculations, and statistical analysis with ease. The unit converter supports over 100 different measurements, from currency and temperature to speed and volume. The intuitive, customizable interface allows you to switch between basic and advanced modes seamlessly. Save your calculation history and share results easily. Pro Calc is the perfect tool for students, engineers, and professionals who demand accuracy and comprehensive functionality. **Precision at your fingertips for every calculation!**",
+    "descriptionTwo": "Features include a built-in constants library for physics and chemistry and RPN (Reverse Polish Notation) support. The graphing mode allows you to plot multiple functions simultaneously. **Premium features unlock matrix and complex number operations.**",
+    "size": 25,
+    "reviews": "150K",
+    "ratingAvg": 4.9,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 120000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/2980b9/ffffff?text=FLIGHT",
+    "title": "Flight Track Air Traffic Status",
+    "companyName": "SkyView Technologies",
+    "id": 17,
+    "description": "Flight Track provides real-time information on all commercial flights globally. Track any flight on an interactive map, view its status (delayed, on-time, landed), and see detailed aircraft information, including speed and altitude. Receive instant push notifications for gate changes, delays, and cancellations, making airport navigation stress-free. Perfect for travelers, aviation enthusiasts, and anyone picking up loved ones. The predictive technology provides highly accurate arrival time estimates, adjusting for weather and air traffic patterns. Flight Track is the most comprehensive and reliable flight monitoring tool available on mobile. **Your essential tool for smooth travel.**",
+    "descriptionTwo": "Features include a dedicated 'Airport View' showing a layout of terminals and services. You can easily share flight status and tracking links with friends or family. **The app provides detailed weather reports for the departure and arrival airports.**",
+    "size": 50,
+    "reviews": "400K",
+    "ratingAvg": 4.7,
+    "downloads": "7M",
+    "ratings": [
+      { "name": "1 star", "count": 3000 },
+      { "name": "2 star", "count": 7000 },
+      { "name": "3 star", "count": 15000 },
+      { "name": "4 star", "count": 100000 },
+      { "name": "5 star", "count": 275000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/3498db/ffffff?text=SHOP",
+    "title": "Shop Savvy Price Comparison",
+    "companyName": "Retail Intelligence Inc.",
+    "id": 18,
+    "description": "Shop Savvy is your ultimate tool for saving money and making smarter purchasing decisions. Scan barcodes or search for products to instantly compare prices across major online and local retailers. Get real-time alerts for price drops on items you're tracking and discover exclusive coupons and deals. Read verified user reviews and view product ratings to ensure you're getting the best value. Whether you're in-store or shopping online, Shop Savvy ensures you never pay more than you should. The intuitive interface makes it easy to add items to your watchlist and track their price history. **Smart shopping has never been this easy!**",
+    "descriptionTwo": "The app includes a dedicated 'Black Friday' and 'Holiday Deals' section with curated lists of the best discounts. You can set a target price for any item and receive a push notification the moment it drops below that amount. **We provide detailed trend charts showing historical price fluctuations for popular products.**",
+    "size": 85,
+    "reviews": "2.1M",
+    "ratingAvg": 4.8,
+    "downloads": "40M",
+    "ratings": [
+      { "name": "1 star", "count": 20000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "5 star", "count": 1390000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/8e44ad/ffffff?text=HOME",
+    "title": "Nest Hub Smart Home Control",
+    "companyName": "Digital Home Connect",
+    "id": 19,
+    "description": "Nest Hub centralizes control of all your connected smart home devices—lights, locks, thermostats, and security cameras—into one intuitive app. Set up custom automation routines like 'Movie Night' (dim lights, lower shades) or 'Away Mode' (arm alarm, adjust temperature). Receive instant notifications for security breaches, smoke detection, or unusual activity. The app supports voice commands and seamlessly integrates with all major smart home ecosystems. Monitor energy usage across your devices to optimize efficiency and save money. Nest Hub is designed to make your home smarter, safer, and more energy-conscious. **Experience seamless smart living with total peace of mind.**",
+    "descriptionTwo": "Features include a live feed from all connected security cameras with two-way audio support. You can grant temporary access to guests or service providers via digital key management. **The app's interface is fully customizable with personalized dashboards for different rooms or family members.**",
+    "size": 75,
+    "reviews": "150K",
+    "ratingAvg": 4.1,
+    "downloads": "2M",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 25000 },
+      { "name": "3 star", "count": 30000 },
+      { "name": "4 star", "count": 40000 },
+      { "name": "5 star", "count": 40000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/e74c3c/ffffff?text=MEDIC",
+    "title": "Health Check Symptom Wellness",
+    "companyName": "Vitality Tech Solutions",
+    "id": 20,
+    "description": "Health Check is a trusted, AI-powered tool for non-emergency symptom checking and personal health logging. Enter your symptoms and receive instant information on potential causes and recommended next steps, all reviewed by licensed medical professionals. Log your vital signs, medications, sleep patterns, and exercise to track your overall wellness over time. The app securely stores your medical history and allows you to share it easily with your doctor. Health Check is a powerful resource for better understanding your body and making proactive health decisions, serving as your personal health data assistant. **Empower yourself with actionable health information.**",
+    "descriptionTwo": "Features include a dedicated section for tracking chronic conditions and personalized medication reminders. **The app is not a substitute for professional medical advice but is meant to supplement it.** We prioritize data privacy and comply with all major health data regulations. **Connect your wearable devices for automatic vital sign syncing.**",
+    "size": 90,
+    "reviews": "50K",
+    "ratingAvg": 4.6,
+    "downloads": "700K",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 3000 },
+      { "name": "4 star", "count": 15000 },
+      { "name": "5 star", "count": 30000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/95a5a6/ffffff?text=CAMERA",
+    "title": "Pro Shot Manual Camera",
+    "companyName": "Shutterbug Software",
+    "id": 21,
+    "description": "Unlock the full potential of your phone's camera with Pro Shot, providing complete manual control over every photographic setting. Adjust ISO, shutter speed, focus, white balance, and exposure compensation for professional-grade results. Shoot in RAW or DNG formats for maximum post-processing flexibility. The app includes advanced features like a live histogram, focus peaking, and exposure bracketing. Designed for enthusiasts and professionals alike, Pro Shot helps you move beyond auto mode and capture images with true artistic intent. **Take stunning, custom-controlled photographs every time.**",
+    "descriptionTwo": "Features include a self-timer, burst mode shooting, and a dedicated light meter tool. **The app provides an in-camera gallery for organizing and viewing your high-resolution shots.** We are continually adding support for new device-specific camera APIs. **A virtual horizon level ensures straight shots.**",
+    "size": 120,
+    "reviews": "90K",
+    "ratingAvg": 4.5,
+    "downloads": "1.5M",
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 30000 },
+      { "name": "5 star", "count": 52000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/f1c40f/333333?text=NEWS",
+    "title": "Headline Daily News Aggregator",
+    "companyName": "Informed World Co.",
+    "id": 22,
+    "description": "Headline Daily delivers the most important news from trusted global and local sources directly to your personalized feed. Our intelligent aggregator cuts through the noise, providing unbiased reporting across politics, technology, finance, and sports. Customize your topics and sources to build a news experience uniquely tailored to your interests. Receive instant alerts for major breaking stories and save articles for offline reading. The clean, distraction-free interface makes consuming news enjoyable and efficient. Headline Daily is your concise, trustworthy source for staying informed about the world's most critical events. **Read smarter, not harder, with your daily headlines.**",
+    "descriptionTwo": "Features include a dedicated fact-check indicator on potentially misleading articles and an easy-to-use search function to explore any topic in depth. **The app is optimized for low data consumption.** **Premium access unlocks ad-free reading and exclusive investigative reports.**",
+    "size": 65,
+    "reviews": "1.8M",
+    "ratingAvg": 4.3,
+    "downloads": "35M",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 350000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 600000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/2c3e50/ffffff?text=LOCK",
+    "title": "Key Master Password Vault",
+    "companyName": "Digital Fortress Security",
+    "id": 23,
+    "description": "Key Master is the only password manager you need to secure your digital life. Store all your complex passwords, sensitive documents, and credit card details in an encrypted, zero-knowledge vault. Generate strong, unique passwords with a single tap. The built-in browser extension (mobile) automatically fills in your login credentials, saving time and preventing typing errors. Sync your vault securely across all your devices using our proprietary encryption method. Key Master provides essential security tools, including a security audit feature that alerts you to weak or compromised passwords. **One master key is all you'll ever need to remember.**",
+    "descriptionTwo": "Features include secure file attachment storage within individual vault items and multi-factor authentication support. The app provides instant security alerts if any of your stored passwords appear in a known data breach. **We offer a 'Secure Notes' feature for storing private text information like PINs or recovery phrases.**",
+    "size": 45,
+    "reviews": "60K",
+    "ratingAvg": 4.9,
+    "downloads": "900K",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 300 },
-      { "name": "3 star", "count": 500 },
-      { "name": "4 star", "count": 1200 },
-      { "name": "5 star", "count": 2900 }
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 18000 },
+      { "name": "5 star", "count": 40000 }
     ]
   },
   {
-    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
-    "title": "PetCare",
-    "companyName": "HappyTails",
+    "image": "https://placehold.co/400x400/f8c471/333333?text=MUSIC",
+    "title": "Melody Creator Mobile Studio",
+    "companyName": "Audio Digital Arts",
     "id": 24,
-    "description": "PetCare lets pet owners manage vet appointments, vaccinations, and health records. Stay organized, connect with nearby clinics, and track your furry friend’s well-being all in one place.",
-    "size": 90,
-    "reviews": 2600,
+    "description": "Melody Creator turns your mobile device into a portable music studio, allowing you to compose, record, and mix professional-quality tracks anytime, anywhere. Use the integrated keyboard, drum machine, and virtual instruments to lay down your ideas. Record multi-track audio with studio-quality effects like reverb, delay, and EQ. The intuitive timeline editor makes arranging and editing your music simple. Access a vast library of loops and samples across multiple genres to kickstart your creativity. Whether you are a beginner or a seasoned producer, Melody Creator provides the tools to bring your sonic vision to life. **Unleash your inner music composer today!**",
+    "descriptionTwo": "Features include full MIDI support for connecting external controllers and an automatic quantization feature to correct timing errors. **Export finished songs to WAV, MP3, or OGG format for sharing.** We provide comprehensive tutorials and a community forum for creative collaboration. **The app is optimized for low-latency audio performance.**",
+    "size": 420,
+    "reviews": "30K",
     "ratingAvg": 4.4,
-    "downloads": 210000,
+    "downloads": "500K",
     "ratings": [
-      { "name": "1 star", "count": 100 },
-      { "name": "2 star", "count": 160 },
-      { "name": "3 star", "count": 300 },
-      { "name": "4 star", "count": 680 },
-      { "name": "5 star", "count": 1360 }
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 10000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/3c8d37/ffffff?text=GARDEN",
+    "title": "Plant Doctor Care Guide",
+    "companyName": "Green Life Systems",
+    "id": 25,
+    "description": "Plant Doctor is the definitive mobile resource for houseplant and garden care. Instantly identify any plant, flower, or tree by simply uploading a photo. Our advanced AI will diagnose common diseases, pest infestations, and environmental issues, providing science-backed treatment plans. Set customized watering, light, and fertilization reminders for all the plants in your personal collection. Access a comprehensive library of care guides for thousands of species, ensuring you have the knowledge to keep your plants thriving. From novice gardeners to seasoned horticulturists, Plant Doctor helps turn your thumb green. **Grow better, grow smarter, grow healthier plants!**",
+    "descriptionTwo": "Features include a light meter to measure ambient light levels for proper placement and a tool to track your plant's growth over time. **You can consult directly with expert botanists for complex issues through the premium service.** **The app’s database is updated weekly with new species and disease information.**",
+    "size": 100,
+    "reviews": "200K",
+    "ratingAvg": 4.8,
+    "downloads": "3M",
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 5000 },
+      { "name": "4 star", "count": 60000 },
+      { "name": "5 star", "count": 132000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/0000ff/ffffff?text=GPT",
+    "title": "AI Chat Assistant Companion",
+    "companyName": "IntelliGen Tech",
+    "id": 18,
+    "description": "The AI Chat Assistant Companion provides instant, accurate answers and creative assistance for any topic. Ask complex questions, draft emails, write code snippets, or generate creative content like poems and scripts. Leveraging the latest large language model, our companion offers a personalized experience that learns from your interactions to provide better, more contextual advice. The interface is intuitive, supporting both text and voice input for maximum convenience. Use our dedicated 'Study Mode' for tutoring help and our 'Brainstorm Mode' for generating novel ideas. **Your intelligent partner for productivity and creativity is here.**",
+    "descriptionTwo": "Features include multi-session context memory and the ability to export chat logs into various document formats. **We offer a selection of pre-made personas (e.g., professional editor, travel guide) to tailor the AI's response style.** **Premium subscription unlocks access to advanced models and higher usage limits.**",
+    "size": 70,
+    "reviews": "5.5M",
+    "ratingAvg": 4.7,
+    "downloads": "100M",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 700000 },
+      { "name": "3 star", "count": 1000000 },
+      { "name": "4 star", "count": 1300000 },
+      { "name": "5 star", "count": 2000000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/8b0000/ffffff?text=FIRE",
+    "title": "Guardian Secure VPN Client",
+    "companyName": "Privacy Shield Inc.",
+    "id": 19,
+    "description": "Guardian Secure VPN Client ensures your internet connection is private, secure, and anonymous. Encrypt your data with military-grade standards to protect against hackers and trackers, especially on public Wi-Fi networks. Bypass geographical content restrictions to access your favorite streaming services from anywhere in the world. Our global network of high-speed servers guarantees minimal loss of connection speed, perfect for streaming and gaming. With a strict no-logs policy, we guarantee that your online activities are never monitored or recorded. Simply connect with one tap and browse with absolute peace of mind. **Secure your digital freedom instantly.**",
+    "descriptionTwo": "The app features a kill switch that automatically stops all traffic if the VPN connection drops. **We offer split tunneling, allowing you to choose which apps use the VPN and which use a normal connection.** **Premium plans include dedicated IP addresses for enhanced security and reliability.**",
+    "size": 30,
+    "reviews": "1.2M",
+    "ratingAvg": 4.8,
+    "downloads": "20M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 720000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/008080/ffffff?text=DOCS",
+    "title": "Document Scanner PDF Creator",
+    "companyName": "Digital Office Tools",
+    "id": 20,
+    "description": "Document Scanner PDF Creator turns your phone's camera into a portable scanner. Easily digitize documents, receipts, business cards, and whiteboards with sharp, high-quality results. Our advanced image processing automatically detects document edges, corrects perspective distortion, and enhances text clarity. Convert scanned images into industry-standard PDF or JPEG files, ready for sharing or printing. Organize your digitized files into custom folders and secure sensitive documents with password protection. This app is essential for students and professionals who need to manage paperless workflow efficiently. **Scan, save, and share documents effortlessly.**",
+    "descriptionTwo": "Features include optical character recognition (OCR) to extract text from images and make it editable. **You can merge multiple scanned pages into a single PDF document.** **We offer automatic syncing to cloud storage services like Dropbox and Google Drive.**",
+    "size": 40,
+    "reviews": "850K",
+    "ratingAvg": 4.6,
+    "downloads": "15M",
+    "ratings": [
+      { "name": "1 star", "count": 5000 },
+      { "name": "2 star", "count": 10000 },
+      { "name": "3 star", "count": 35000 },
+      { "name": "4 star", "count": 250000 },
+      { "name": "5 star", "count": 550000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/0000ff/ffffff?text=CUBE",
+    "title": "3D Modeler Design Studio",
+    "companyName": "Visual Forge Systems",
+    "id": 21,
+    "description": "3D Modeler Design Studio is a powerful, yet accessible tool for creating three-dimensional models on your tablet or phone. Sculpt, paint, and texture complex objects using an intuitive touch interface with support for layers and masking. Export your finished work in industry-standard formats like OBJ and STL, making it ready for 3D printing or integration into game engines. The app includes a comprehensive library of starter assets and tutorials to help beginners learn the basics quickly. Take your designs anywhere and let inspiration strike at any moment. **Design, render, and create your 3D world!**",
+    "descriptionTwo": "Features include real-time rendering with adjustable lighting and shadow effects. **The app supports professional graphics pens for pressure-sensitive detailing.** **Premium unlocks advanced sculpting brushes and unlimited polycount capability for complex models.**",
+    "size": 550,
+    "reviews": "100K",
+    "ratingAvg": 4.2,
+    "downloads": "1.2M",
+    "ratings": [
+      { "name": "1 star", "count": 15000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 25000 },
+      { "name": "4 star", "count": 25000 },
+      { "name": "5 star", "count": 15000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/ff7f50/ffffff?text=RUN",
+    "title": "Runner Track GPS Fitness",
+    "companyName": "Peak Performance Labs",
+    "id": 22,
+    "description": "Runner Track GPS Fitness is your essential partner for tracking and optimizing your running, walking, and cycling workouts. Use accurate GPS mapping to track your route, distance, pace, and calories burned in real-time. Set personalized goals for distance or time and receive encouraging voice feedback as you reach milestones. Our community features allow you to share your achievements, participate in virtual races, and connect with local running groups. Sync data seamlessly with all major fitness wearables. Runner Track provides detailed historical analysis of your performance to help you push your limits and achieve your next personal best. **Run smarter and stay motivated every day!**",
+    "descriptionTwo": "The app includes interval training modes and customizable coaching plans for 5K, 10K, and marathon distances. **We offer a safety feature to share your live location with trusted contacts during a run.** **Connect the app to music services to control your playlist directly within the interface.**",
+    "size": 80,
+    "reviews": "4.1M",
+    "ratingAvg": 4.7,
+    "downloads": "70M",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 2150000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/9acd32/ffffff?text=CAL",
+    "title": "Time Master Ultimate Organizer",
+    "companyName": "Efficiency Flow Tech",
+    "id": 23,
+    "description": "Time Master Ultimate Organizer brings your calendar, to-do lists, and note-taking into one powerful, unified interface. Schedule appointments easily, set smart reminders, and organize your daily tasks with drag-and-drop simplicity. The app features customizable calendar views (day, week, month, agenda) and supports integration with all major external calendar services. Use our unique 'Focus Mode' to block out distractions and dedicate specific time blocks to priority tasks. Time Master helps you visualize your entire schedule and workload at a glance, boosting your personal and professional productivity. **Master your day and accomplish more goals!**",
+    "descriptionTwo": "Features include a habit tracker with streak visualization to help you build positive routines. **The note-taking section supports rich text formatting, voice memos, and image attachments.** **Share your calendar and collaborate on tasks with family members or team colleagues easily.**",
+    "size": 65,
+    "reviews": "900K",
+    "ratingAvg": 4.5,
+    "downloads": "18M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 280000 },
+      { "name": "5 star", "count": 530000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/40e0d0/ffffff?text=WEATHER",
+    "title": "Sky Forecast Live Weather",
+    "companyName": "Atmosphere Data Labs",
+    "id": 24,
+    "description": "Sky Forecast Live Weather delivers hyper-accurate, real-time weather information and future forecasts right down to your street address. View detailed hourly and 10-day forecasts, radar maps showing precipitation and storm movements, and severe weather alerts customized for your location. Track essential metrics like humidity, wind speed, UV index, and air quality. The app's beautiful, intuitive design makes checking the weather a pleasant experience, with dynamic backgrounds that change based on current conditions. Stay ahead of the elements whether you are planning your commute or a weekend trip. **Your most accurate weather source, guaranteed.**",
+    "descriptionTwo": "Features include animated radar overlays and an interactive map showing temperature highs and lows across your region. **The app provides detailed graphs showing pressure changes and dew point.** **We offer an integrated air quality index with alerts for poor conditions.**",
+    "size": 40,
+    "reviews": "3.5M",
+    "ratingAvg": 4.6,
+    "downloads": "55M",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 1500000 }
+    ]
+  },
+  {
+    "image": "https://placehold.co/400x400/a52a2a/ffffff?text=FOOD",
+    "title": "Gourmet Chef Recipe Finder",
+    "companyName": "Culinary Tech Group",
+    "id": 25,
+    "description": "Gourmet Chef Recipe Finder unlocks a world of culinary possibilities with thousands of chef-tested recipes and easy-to-follow cooking instructions. Filter recipes based on dietary needs (vegan, keto, gluten-free), cook time, or ingredients you have on hand. Save your favorites, create digital cookbooks, and scale ingredient quantities automatically based on the number of servings you need. The guided cooking mode keeps the screen awake and provides step-by-step instructions, complete with voice control support. Gourmet Chef is designed to inspire your inner cook and simplify every meal preparation, from weeknight dinners to holiday feasts. **Turn everyday cooking into a culinary delight!**",
+    "descriptionTwo": "Features include a built-in pantry inventory to suggest recipes based on available ingredients and a meal planning tool for organizing your week. **The app provides video tutorials for complex cooking techniques.** **Share your own recipes with our active community and gain followers.**",
+    "size": 110,
+    "reviews": "1.6M",
+    "ratingAvg": 4.7,
+    "downloads": "30M",
+    "ratings": [
+      { "name": "1 star", "count": 10000 },
+      { "name": "2 star", "count": 20000 },
+      { "name": "3 star", "count": 50000 },
+      { "name": "4 star", "count": 520000 },
+      { "name": "5 star", "count": 1000000 }
     ]
   }
 ]
