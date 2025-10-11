@@ -1,5 +1,5 @@
 /* eslint-disable no-irregular-whitespace */
-import React, { useState } from "react";
+import React, { Suspense, useState } from "react";
 import { useLoaderData } from "react-router";
 import Card from "../Card/Card";
 import NoAppFound from "../../ErrorPages/NoAppFound";
@@ -57,7 +57,12 @@ const filteredItems = data.filter(item =>
                 {
                     // filteredItems.map((singleApp)=><Card singleApp={singleApp} key={singleApp.id}></Card>)
 
-                    filteredItems.length === 0? <NoAppFound></NoAppFound>: <div className=" mx-[80px] text-center grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">{filteredItems.map((singleApp)=><Card singleApp={singleApp} key={singleApp.id}></Card>)}</div>
+                    filteredItems.length === 0? <NoAppFound></NoAppFound>: 
+
+                    <Suspense fallback={<span className="loading loading-bars loading-xl"></span>}>
+                        <div className=" mx-[80px] text-center grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">{filteredItems.map((singleApp)=><Card singleApp={singleApp} key={singleApp.id}></Card>)}</div>
+                    </Suspense>
+            
                     // <Card
                 }
             {/* </div> */}

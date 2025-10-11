@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense } from "react";
 import Banner from "../BannerSection/BannerSection";
 import StatesSection from "../StatesSection/StatesSection";
 import TrdndingApps from "../TrdndingApps/TrdndingApps";
@@ -15,7 +15,11 @@ const Home = () =>{
             <Banner></Banner>
             <StatesSection></StatesSection>
             <TrdndingApps></TrdndingApps>
-            <HomeCardView data={data}></HomeCardView>
+            {/* <HomeCardView data={data}></HomeCardView> */}
+            <Suspense fallback={<span className="loading loading-bars loading-xl"></span>}>
+                <HomeCardView data={data}></HomeCardView>
+
+            </Suspense>
         </div>
     )
 }

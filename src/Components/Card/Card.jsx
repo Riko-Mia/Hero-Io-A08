@@ -70,18 +70,6 @@ const Card = ({singleApp}) =>{
 </div>
 
 
-
-{/*           
-           <div className="bg-white w-[348px] rounded-4xl" >
-            <div className="rounded-3xl">
-                <img>
-                </img>
-            </div>
-                <h1>Forest: Focus for Productivity</h1>
-            <div>
-                <p className="bg-[#F1F5E8] text-[#00D390] text-[16px]"></p>
-            </div>
-           </div> */}
         </div>
       </Link>
 
